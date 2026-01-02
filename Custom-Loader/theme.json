@@ -27,6 +27,71 @@
 						"SP"
 					]
 				},
+				"Angry Cute": {
+					"css/angry_cute.css": [
+						"SP"
+					]
+				},
+				"Coffee Cat": {
+					"css/coffee_cat.css": [
+						"SP"
+					]
+				},
+				"Corgi Swim": {
+					"css/corgi_swim.css": [
+						"SP"
+					]
+				},
+				"Dancing Banana": {
+					"css/dancing_banana.css": [
+						"SP"
+					]
+				},
+				"Dog Face": {
+					"css/dog_face.css": [
+						"SP"
+					]
+				},
+				"Dog Tail": {
+					"css/dog_tail.css": [
+						"SP"
+					]
+				},
+				"Dog Walk 1": {
+					"css/dog_walk_1.css": [
+						"SP"
+					]
+				},
+				"Dog Walk 2": {
+					"css/dog_walk_2.css": [
+						"SP"
+					]
+				},
+				"Loading Bar Walk": {
+					"css/loading_bar_walk.css": [
+						"SP"
+					]
+				},
+				"Meow Loading": {
+					"css/meow_loading.css": [
+						"SP"
+					]
+				},
+				"Slidyboy": {
+					"css/slidyboy.css": [
+						"SP"
+					]
+				},
+				"Steamer": {
+					"css/steamer.css": [
+						"SP"
+					]
+				},
+				"Yarn Cat": {
+					"css/yarn_cat.css": [
+						"SP"
+					]
+				},
 				"Custom": {
 					"css/custom.css": [
 						"SP"

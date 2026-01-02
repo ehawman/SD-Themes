@@ -5,6 +5,8 @@
 
 .loadingthrobber_Container_3sa1N img {
     content: url("/themes_custom/Custom-Loader/images/cat.gif");
-    height: 250px;
-    width: 250px;
+    width: 25vw;
+    height: auto !important;
+    max-width: none !important;
+    max-height: none !important;
 }
